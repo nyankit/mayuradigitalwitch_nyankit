@@ -1,6 +1,6 @@
 <p align="center">
   
-<img src="https://64.media.tumblr.com/4409be3988a32514a937a812d4a8903c/dc8d95c05a403ae8-48/s2048x3072/df8f1a8cbeae592362911ff288b68eea120d6414.pnj" />
+<img src="https://64.media.tumblr.com/4bcdd94fc0f50ea35549ff112bc6ac9b/c9d0a1e750bc5e94-de/s1280x1920/e247a1ae876675eeab861e79bc49b7281598a959.pnj" />
 
 <p align="center">
   
@@ -32,4 +32,4 @@
     
 <p align="center">
   
-<img src="https://64.media.tumblr.com/60a76f8ef6ec6f87b2fccd5ee81dee45/dc8d95c05a403ae8-2e/s2048x3072/b9e8918c5683f07cb005405283faebf640b18d9d.pnj" />
+<img src="https://64.media.tumblr.com/4bcdd94fc0f50ea35549ff112bc6ac9b/c9d0a1e750bc5e94-de/s1280x1920/e247a1ae876675eeab861e79bc49b7281598a959.pnj" />
