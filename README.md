@@ -13,6 +13,9 @@
   <a href="https://bottleofmilkchan.atabook.org/">α𝗍αᑲ𝗄</a> .
   <a href="https://pronouns.cc/@pupwood/">ρ𝗋𐓣𝗌 𝖼𝖼 </a> .
 
+<p align="center">
+  <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cee0cda9-1b34-42e7-9a3b-f9c3fdc9797f/dm9ksn1-8e397a0e-475d-4377-8d88-72abc79bd5a4.png/v1/fill/w_580,h_580/untitled365_by_daintymwinii2_dm9ksn1-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NTgwIiwicGF0aCI6Ii9mL2NlZTBjZGE5LTFiMzQtNDJlNy05YTNiLWY5YzNmZGM5Nzk3Zi9kbTlrc24xLThlMzk3YTBlLTQ3NWQtNDM3Ny04ZDg4LTcyYWJjNzliZDVhNC5wbmciLCJ3aWR0aCI6Ijw9NTgwIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.SCaVrmR77W7dhMplbdi_FZ482mI0p2m8BUqG35JJAtc" />
+
   <p align="center">
     ${\color{#635c5c}\text{𓂅  mia ! nyan  . }}$
     
