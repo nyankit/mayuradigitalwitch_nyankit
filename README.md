@@ -25,10 +25,6 @@
   <p align="center">
     ${\color{#b0aeae}\text{꒰ ᩧ 𓈒 "and it feels so right !" ⁄⁄͈ . ᴗ͈)}}$
     
-<p align="center">
-    EN/BD/AR
-  <p align="center">
-    pierrot nonsharing yume . kin / dbls dni
     
 <p align="center">
   
